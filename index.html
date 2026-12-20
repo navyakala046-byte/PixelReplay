@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PixelReplay - Pixel Art Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>PixelReplay</h1>
+        <p>Create your own pixel art!</p>
+
+        <!-- Color Palette -->
+        <div class="toolbar">
+
+            <button class="color" data-color="#000000" style="background:#000000"></button>
+
+            <button class="color" data-color="#ff0000" style="background:#ff0000"></button>
+
+            <button class="color" data-color="#00ff00" style="background:#00ff00"></button>
+
+            <button class="color" data-color="#0000ff" style="background:#0000ff"></button>
+
+            <button class="color" data-color="#ffff00" style="background:#ffff00"></button>
+
+            <input type="color" id="customColor" value="#ff00ff">
+
+            <button id="eraser">Eraser</button>
+
+        </div>
+
+        <!-- Undo and Redo -->
+        <div class="controls">
+
+            <button id="undo">Undo</button>
+            <button id="redo">Redo</button>
+            <button id="clear">Clear Board</button>
+
+        </div>
+
+        <!-- Pixel Grid -->
+        <div id="grid"></div>
+
+        <!-- Replay Controls -->
+        <div class="replay-controls">
+
+            <button id="replay">Replay</button>
+
+            <select id="speed">
+                <option value="1">1x Speed</option>
+                <option value="2">2x Speed</option>
+                <option value="4">4x Speed</option>
+            </select>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

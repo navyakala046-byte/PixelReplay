@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin: 30px auto;
+    width: 90%;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 36px;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #cccccc;
+    font-size: 18px;
+}
+
+/* Toolbar */
+
+.toolbar,
+.controls,
+.replay-controls {
+    margin: 15px;
+}
+
+button,
+select {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:disabled,
+select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Color Palette */
+
+.color {
+    width: 45px;
+    height: 45px;
+    border: 2px solid white;
+    vertical-align: middle;
+}
+
+input[type="color"] {
+    width: 45px;
+    height: 45px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+/* Pixel Grid */
+
+#grid {
+    display: grid;
+
+    grid-template-columns: repeat(16, 1fr);
+    grid-template-rows: repeat(16, 1fr);
+
+    width: min(90vw, 480px);
+    height: min(90vw, 480px);
+
+    margin: 20px auto;
+
+    border: 3px solid white;
+
+    touch-action: none;
+    user-select: none;
+}
+
+.pixel {
+    background-color: white;
+    border: 1px solid #cccccc;
+
+    min-width: 0;
+    min-height: 0;
+}
+
+/* Replay Controls */
+
+.replay-controls {
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 96%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #grid {
+        width: 90vw;
+        height: 90vw;
+    }
+
+    button,
+    select {
+        font-size: 14px;
+        padding: 9px 12px;
+    }
+
+}
